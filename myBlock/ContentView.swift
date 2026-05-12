@@ -4,7 +4,7 @@
 //
 //  Created by Peter Pineda on 5/11/26.
 //
-
+import Foundation
 import SwiftUI
 
 struct ContentView: View {

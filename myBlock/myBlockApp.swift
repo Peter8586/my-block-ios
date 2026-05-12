@@ -1,17 +1,14 @@
-//
-//  myBlockApp.swift
-//  myBlock
-//
-//  Created by Peter Pineda on 5/11/26.
-//
+
+import Foundation
+import SwiftUI
 
 import SwiftUI
 
 @main
-struct myBlockApp: App {
+struct MyBlockApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
         }
     }
 }
